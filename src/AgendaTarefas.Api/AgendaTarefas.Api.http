@@ -1,0 +1,6 @@
+@AgendaTarefas.Api_HostAddress = http://localhost:5058
+
+GET {{AgendaTarefas.Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
